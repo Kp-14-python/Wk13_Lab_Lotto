@@ -1,0 +1,6 @@
+<launchConfiguration type="org.eclipse.jdt.launching.localJavaApplication">
+<stringAttribute key="org.eclipse.jdt.launching.PROJECT_ATTR" value="Lab6_KushPatel"/>
+<stringAttribute key="org.eclipse.jdt.launching.MAIN_TYPE" value="lotto.LottoApp"/>
+<stringAttribute key="org.eclipse.jdt.launching.VM_ARGUMENTS" value="--module-path &quot;C:/Users/patel/OneDrive/Desktop/openjfx-27.0.1_windows-x64_bin-sdk/javafx-sdk-27.0.1/lib&quot; --add-modules javafx.controls --enable-native-access=javafx.graphics,ALL-UNNAMED"/>
+</launchConfiguration>
+
