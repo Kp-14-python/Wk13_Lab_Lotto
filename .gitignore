@@ -2,3 +2,4 @@ bin/
 data/
 .metadata/
 lotto_db*
+mysql-local.properties
